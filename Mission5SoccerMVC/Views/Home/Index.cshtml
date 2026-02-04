@@ -1,0 +1,71 @@
+﻿@{
+    ViewData["Title"] = "The Story";
+}
+
+<div class="text-center mb-4">
+    <h1 class="display-4"><b>"I learned all about life <em>with a ball at my feet</em>"</b></h1>
+    <p>- Ronaldinho</p>
+</div>
+
+<!-- First Container: Image on Left, Text on Right -->
+<div class="container mb-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6 mb-3 mb-lg-0">
+            <img src="~/img/early days.jpg" class="img-fluid rounded" alt="Early Days" />
+        </div>
+        <div class="col-lg-6">
+            <h2>Early Days</h2>
+            <p>
+                As soon as I was walking, I was kicking a ball. Soccer is an art, a beautiful way to 
+                bring people of all backgrounds together, united in a common cause. The game teaches skills 
+                applicable to life: teamwork, discipline, leadership, communication. In an increasingly busy world,
+                filled with screens and the constant need to be multitasking...
+                <br /><br />
+                Soccer is my escape. 
+                <br /><br />
+                Just me and the ball.
+                <br /><br />
+                Leaving the stress behind.
+                <br /><br /> 
+                What started as a hobby developed into a lifelong passion. I'd go back in a heartbeat.
+                <br /><br />
+                In the blink of an eye, it was all over. A simple game, with a few people, a ball, and a field, can be foundational for life. Some may say that soccer is
+                just a sport. But for me, it gave meaning, goals to passionately work towards, and the environment to become a better person.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Second Container: Text on Left, Image on Right -->
+<div class="container mb-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6 order-lg-1 order-2">
+            <h2>The Farewell</h2>
+            <p>
+                Soccer is a microcosm of life. It teaches valuable, albeit difficult, life lessons. 
+                <ul>
+                    <li>Minimal growth took hours of practice. Performing well requires practice, but practice won't yield immediately visible results.</li>
+                    <li>I won <em>one single</em> tournament in 15 years of playing. You don't always win at life, no matter how hard you work.</li>
+                    <li>After being cut my freshman year of high school, I became a team captain my junior and senior year. Early "failures" don't dictate your potential.</li>
+                    <li>My sophomore year, we allowed only 6 goals, a state record. Undefeated in 16 games, we lost in the first round of playoffs.
+                        No matter how badly you want something, even if you "deserve" it, it might not happen.</li>
+                    <li>COVID ended my junior season early. You can't control what happens in the world. You can only control how you respond.</li>
+                    <li>A broken leg and concussion each placed me on the bench for 5 games. Sometimes you have to slow down, even if it's the last thing you want.</li>
+                    <li>3 of my teammates lost their fathers to heart attacks within a year. Prioritize the people and relationships that matter most.</li>
+                    <li>My teammates are my brothers. The Clan of Brothers. Once a Viking, always a Viking. Community matters. Loved people love people.</li>
+                </ul>
+
+            </p>
+        </div>
+        <div class="col-lg-6 order-lg-2 order-1 mb-3 mb-lg-0">
+            <img src="~/img/the farewell.jpg" class="img-fluid rounded" alt="The Farewell" />
+        </div>
+    </div>
+</div>
+
+<!-- Centered Button Linking to Coaching Page -->
+<div class="text-center mb-5">
+    <a asp-controller="Home" asp-action="Coaching" class="btn btn-turf btn-lg">
+        Coach's Corner <span class="ms-2">→</span>
+    </a>
+</div>
